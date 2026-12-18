@@ -34,7 +34,7 @@ jobs:
 
       - name: Build APK
         run: |
-          cd project
+          cd project/BRAVO2_GAMEPAD_0_2
           gradle assembleDebug
 
       - name: Upload APK
